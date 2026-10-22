@@ -1,0 +1,38 @@
+## Interface: 16001
+## Version: 1.60.1.0
+## X-Date: 2026-10-22
+
+## Title: Meower
+## Author: MorphieBlossom (Morphenia AD-EU)
+## Notes: Auto reply on chat with custom phrases, emotes, invites, or kick prompts.
+## Category: User Interface
+## SavedVariables: MeowerData
+## IconTexture: Interface\AddOns\Meower\Media\meower-icon.png
+
+## X-Flavor: forever
+## X-Expansion: Forever
+## X-Github: https://github.com/MorphieBlossom/wow-meower
+## X-Curse-Project-ID: 1547349
+## X-CurseForge: https://www.curseforge.com/wow/addons/meower
+
+# Forever runs on the mainline (Midnight 12.1.5) engine, so the module set is
+# identical to the retail build. The only dead weight is the Instance chat
+# watcher: the CHAT_MSG_INSTANCE_CHAT events exist, but Forever has no LFG, so
+# that watcher never fires.
+Libraries\Load_Libraries.xml
+Init.lua
+Modules\Strings.lua
+Modules\Settings.lua
+Modules\Core\Hooks.lua
+Modules\Core\Constants.lua
+Modules\Core\Helpers.lua
+Modules\Core\EmoteProvider.lua
+Modules\Core\Filters.lua
+Modules\Core\Watchers.lua
+Modules\Core\Debug.lua
+Modules\Core\WatchersPanel.lua
+Modules\Display\IconDisplay.lua
+Modules\Changelog.lua
+Modules\Extras\Stats.lua
+Modules\Extras\StatsPanel.lua
+Modules\Extras\Woofer.lua

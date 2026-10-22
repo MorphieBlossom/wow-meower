@@ -1,8 +1,12 @@
 # <img src="https://raw.githubusercontent.com/MorphieBlossom/wow-meower/refs/heads/main/src/Media/meower-icon.png" width="50" height="50"> Meower
 
-### Version 12.1.5.0 - available for World of Warcraft ![Version](https://img.shields.io/badge/version-12.1.5-blue)
+### Version 12.1.5.1 - available for World of Warcraft ![Version](https://img.shields.io/badge/version-12.1.5-blue)
 
 👉 View the [changelog here](https://raw.githubusercontent.com/MorphieBlossom/wow-meower/main/CHANGELOG.md)
+
+### Version 1.60.1.0 - available for World of Warcraft - Forever ![Version](https://img.shields.io/badge/version-1.60.1-blue)
+
+👉 View the [changelog here](https://raw.githubusercontent.com/MorphieBlossom/wow-meower/main/CHANGELOG_Forever.md)
 
 ### What this addon does?
 World of Warcraft addon that auto-replies to chat. Set up watchers — each one matches phrases in chat and fires a response: a text reply, a standard emote, a group invite, a kick popup, or any combination.

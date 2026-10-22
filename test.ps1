@@ -4,8 +4,9 @@ $projectName  = "Meower"
 
 # Define targets here (extend as needed)
 $options = @(
-  [pscustomobject]@{ Name = "Retail"; Dir = "_retail_";  TocSuffix = ""      }, # uses Meower.toc
-  [pscustomobject]@{ Name = "PTR";    Dir = "_ptr_";     TocSuffix = ""      } # uses Meower.toc
+  [pscustomobject]@{ Name = "Retail";  Dir = "_retail_";  TocSuffix = ""        }, # uses Meower.toc
+  [pscustomobject]@{ Name = "PTR";     Dir = "_ptr_";     TocSuffix = ""        }, # uses Meower.toc
+  [pscustomobject]@{ Name = "Forever"; Dir = "_forever_"; TocSuffix = "Forever" } # uses Meower_Forever.toc
 )
 
 # Resolve WoW root
